@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cole Short</title>
+<meta name="description" content="Cole Short. Poli sci at Cal Poly SLO, photo and video with Flic Media Studio, snowboarding at China Peak, surfing the Central Coast and building side projects.">
+<meta name="theme-color" content="#05040a">
+<meta property="og:title" content="Cole Short">
+<meta property="og:description" content="Film it. Ride it. Build it.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2305040a'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial Black,Arial' font-weight='900' font-size='30' fill='%23a78bfa'%3ECS%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><span></span></div>
+<div class="cursor-glow" aria-hidden="true"></div>
+
+<header class="nav">
+  <a href="#top" class="logo" aria-label="Back to top">CS<span>.</span></a>
+  <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+  <nav id="menu" class="menu">
+    <a href="#about">About</a>
+    <a href="#flic">Flic</a>
+    <a href="#youtube">YouTube</a>
+    <a href="#projects">Projects</a>
+    <a href="#timeline">Experience</a>
+    <a href="#find">Find me</a>
+  </nav>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero" id="hero">
+  <canvas id="snow" aria-hidden="true"></canvas>
+  <div class="hero-aurora" aria-hidden="true"></div>
+  <div class="hero-inner">
+    <p class="eyebrow reveal-hero" style="--d:.1s">Fresno raised · Cal Poly SLO</p>
+    <h1 class="hero-name" aria-label="Cole Short">
+      <span class="word"><span class="ch">C</span><span class="ch">o</span><span class="ch">l</span><span class="ch">e</span></span>
+      <span class="word"><span class="ch">S</span><span class="ch">h</span><span class="ch">o</span><span class="ch">r</span><span class="ch">t</span></span>
+    </h1>
+    <p class="tagline reveal-hero" style="--d:1s">Film it. Ride it. Build it.</p>
+    <p class="roles reveal-hero" style="--d:1.2s" aria-live="polite"><span class="roles-label">currently</span> <span class="role" id="role">photographer</span></p>
+    <div class="hero-cta reveal-hero" style="--d:1.4s">
+      <a href="#flic" class="btn btn-primary magnetic">See my work</a>
+      <a href="https://www.youtube.com/@cdubbshort" target="_blank" rel="noopener" class="btn btn-ghost magnetic">YouTube ↗</a>
+    </div>
+    <div class="mode reveal-hero" style="--d:1.6s" role="group" aria-label="Background mode">
+      <button class="mode-btn active" data-mode="snow" aria-pressed="true">❄ Snow</button>
+      <button class="mode-btn" data-mode="surf" aria-pressed="false">🌊 Surf</button>
+      <button class="mode-btn" data-mode="glow" aria-pressed="false">✦ Glow</button>
+    </div>
+    <p class="hint reveal-hero" style="--d:1.8s">move, drag or tap the sky</p>
+  </div>
+  <a href="#about" class="scroll-cue" aria-label="Scroll down"><span></span></a>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track">
+  <span>SNOWBOARD</span><i>✦</i><span>SURF</span><i>✦</i><span>PHOTO</span><i>✦</i><span>VIDEO</span><i>✦</i><span>CALIFORNIA POLICY</span><i>✦</i><span>AI TOOLS</span><i>✦</i><span>SIDE PROJECTS</span><i>✦</i>
+  <span>SNOWBOARD</span><i>✦</i><span>SURF</span><i>✦</i><span>PHOTO</span><i>✦</i><span>VIDEO</span><i>✦</i><span>CALIFORNIA POLICY</span><i>✦</i><span>AI TOOLS</span><i>✦</i><span>SIDE PROJECTS</span><i>✦</i>
+</div></div>
+
+<!-- ABOUT -->
+<section class="section about" id="about">
+  <div class="section-head reveal"><span class="num">01</span><h2>About</h2></div>
+  <div class="about-grid">
+    <div class="about-copy reveal">
+      <p class="big">Hey, I'm Cole.</p>
+      <p>I grew up in Fresno and now I'm studying political science at Cal Poly SLO. In the winter I'm snowboarding at China Peak and when there's swell I'm surfing somewhere on the Central Coast.</p>
+      <p>I shoot photo and video through my business Flic Media Studio and I post clips on my YouTube. I'm really into California policy and how the state actually runs. I also build side projects with AI tools just because it's fun.</p>
+    </div>
+    <div class="about-card tilt reveal" tabindex="0">
+      <div class="photo-pending"><span class="pending">PENDING</span><small>Profile photo of Cole</small></div>
+      <ul class="chips">
+        <li>📍 Fresno area</li><li>🎓 Cal Poly SLO</li><li>🏂 China Peak</li><li>🏄 Central Coast</li><li>📷 Flic Media Studio</li><li>🏛 CA policy</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- FLIC -->
+<section class="section flic" id="flic">
+  <div class="section-head reveal"><span class="num">02</span><h2>Flic Media Studio</h2></div>
+  <p class="lede reveal">My photo and video business. Shooting, editing and telling stories with visuals since January 2025.</p>
+  <div class="filters reveal" role="tablist" aria-label="Filter gallery">
+    <button class="filter active" data-filter="all" role="tab" aria-selected="true">All</button>
+    <button class="filter" data-filter="photo" role="tab" aria-selected="false">Photo</button>
+    <button class="filter" data-filter="video" role="tab" aria-selected="false">Video</button>
+  </div>
+  <div class="gallery" id="gallery">
+    <button class="tile g1 tall reveal" data-type="photo" data-title="Photo slot 1"><span class="tile-label"><span class="pending">PENDING</span>Photo 1</span></button>
+    <button class="tile g2 reveal" data-type="video" data-title="Video slot 1"><span class="play" aria-hidden="true"></span><span class="tile-label"><span class="pending">PENDING</span>Video 1</span></button>
+    <button class="tile g3 reveal" data-type="photo" data-title="Photo slot 2"><span class="tile-label"><span class="pending">PENDING</span>Photo 2</span></button>
+    <button class="tile g4 wide reveal" data-type="photo" data-title="Photo slot 3"><span class="tile-label"><span class="pending">PENDING</span>Photo 3</span></button>
+    <button class="tile g5 reveal" data-type="video" data-title="Video slot 2"><span class="play" aria-hidden="true"></span><span class="tile-label"><span class="pending">PENDING</span>Video 2</span></button>
+    <button class="tile g6 tall reveal" data-type="photo" data-title="Photo slot 4"><span class="tile-label"><span class="pending">PENDING</span>Photo 4</span></button>
+    <button class="tile g7 reveal" data-type="photo" data-title="Photo slot 5"><span class="tile-label"><span class="pending">PENDING</span>Photo 5</span></button>
+    <button class="tile g8 reveal" data-type="video" data-title="Video slot 3"><span class="play" aria-hidden="true"></span><span class="tile-label"><span class="pending">PENDING</span>Video 3</span></button>
+    <button class="tile g10 reveal" data-type="photo" data-title="Photo slot 6"><span class="tile-label"><span class="pending">PENDING</span>Photo 6</span></button>
+    <button class="tile g9 wide reveal" data-type="photo" data-title="Photo slot 7"><span class="tile-label"><span class="pending">PENDING</span>Photo 7</span></button>
+  </div>
+  <div class="flic-links reveal">
+    <span class="pending-link">Flic Media Studio site or Instagram <span class="pending">PENDING</span></span>
+    <span class="pending-link">Booking contact <span class="pending">PENDING</span></span>
+  </div>
+</section>
+
+<!-- YOUTUBE -->
+<section class="section yt" id="youtube">
+  <div class="section-head reveal"><span class="num">03</span><h2>YouTube</h2></div>
+  <a class="channel reveal magnetic" href="https://www.youtube.com/@cdubbshort" target="_blank" rel="noopener">
+    <span class="channel-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="1.5" y="4.5" width="21" height="15" rx="4.5" fill="currentColor"/><path d="M10 8.8v6.4l5.6-3.2z" fill="#05040a"/></svg></span>
+    <span class="channel-text"><strong>@cdubbshort</strong><small>Snowboarding, outdoors and clips</small></span>
+    <span class="channel-go">Watch ↗</span>
+  </a>
+  <!-- To add a video: put the YouTube video ID in data-yt-id (example: data-yt-id="dQw4w9WgXcQ") and a title in data-title -->
+  <div class="videos">
+    <div class="video reveal" data-yt-id="" data-title="Featured video 1"></div>
+    <div class="video reveal" data-yt-id="" data-title="Featured video 2"></div>
+    <div class="video reveal" data-yt-id="" data-title="Featured video 3"></div>
+  </div>
+  <div class="ssc reveal">
+    <div>
+      <strong>Small Scale Civil</strong>
+      <p>My faceless short video brand teaching construction and civil engineering on TikTok and YouTube.</p>
+    </div>
+    <span class="pending-link">@smallscalecivil link <span class="pending">PENDING</span></span>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="section projects" id="projects">
+  <div class="section-head reveal"><span class="num">04</span><h2>Projects</h2></div>
+  <p class="lede reveal">Stuff I've built. Tap a card to flip it.</p>
+  <div class="cards">
+    <button class="card reveal" aria-pressed="false"><span class="card-inner">
+      <span class="face front"><span class="card-emoji">📐</span><span class="card-title">SiteForm Takeoff</span><span class="card-tag">Web app · AI</span><span class="flip-hint">tap to flip ↻</span></span>
+      <span class="face back"><span class="card-title">SiteForm Takeoff</span><span class="card-body">An AI first preconstruction takeoff web app for me and my teammates at Avison. Started December 2026.</span><span class="card-pend">Link + screenshot <span class="pending">PENDING</span></span></span>
+    </span></button>
+    <button class="card reveal" aria-pressed="false"><span class="card-inner">
+      <span class="face front"><span class="card-emoji">🔀</span><span class="card-title">Switchboard</span><span class="card-tag">AI tool</span><span class="flip-hint">tap to flip ↻</span></span>
+      <span class="face back"><span class="card-title">Switchboard</span><span class="card-body">Routes my chats across multiple AI models from one place.</span><span class="card-pend">Link + screenshot <span class="pending">PENDING</span></span></span>
+    </span></button>
+    <button class="card reveal" aria-pressed="false"><span class="card-inner">
+      <span class="face front"><span class="card-emoji">🎙</span><span class="card-title">Podcast Pipeline</span><span class="card-tag">Automation</span><span class="flip-hint">tap to flip ↻</span></span>
+      <span class="face back"><span class="card-title">Podcast Pipeline</span><span class="card-body">Turns a recorded Discord podcast into vertical clips with captions and titles.</span><span class="card-pend">Link + demo <span class="pending">PENDING</span></span></span>
+    </span></button>
+    <button class="card reveal" aria-pressed="false"><span class="card-inner">
+      <span class="face front"><span class="card-emoji">🏂</span><span class="card-title">After Hours Powder Run</span><span class="card-tag">Game</span><span class="flip-hint">tap to flip ↻</span></span>
+      <span class="face back"><span class="card-title">After Hours Powder Run</span><span class="card-body">A snowboarding game I made.</span><span class="card-pend">Play link + screenshot <span class="pending">PENDING</span></span></span>
+    </span></button>
+    <button class="card reveal" aria-pressed="false"><span class="card-inner">
+      <span class="face front"><span class="card-emoji">☀️</span><span class="card-title">Cole's Daily</span><span class="card-tag">Productivity site</span><span class="flip-hint">tap to flip ↻</span></span>
+      <span class="face back"><span class="card-title">Cole's Daily</span><span class="card-body">My productivity site.</span><span class="card-pend">Link + screenshot <span class="pending">PENDING</span></span></span>
+    </span></button>
+    <button class="card reveal" aria-pressed="false"><span class="card-inner">
+      <span class="face front"><span class="card-emoji">🧰</span><span class="card-title">Cole's Toolbox</span><span class="card-tag">Web kit</span><span class="flip-hint">tap to flip ↻</span></span>
+      <span class="face back"><span class="card-title">Cole's Toolbox</span><span class="card-body">A web kit of productivity tools.</span><span class="card-pend">Link + screenshot <span class="pending">PENDING</span></span></span>
+    </span></button>
+    <button class="card reveal" aria-pressed="false"><span class="card-inner">
+      <span class="face front"><span class="card-emoji">🧮</span><span class="card-title">Fresno Quantity Converter</span><span class="card-tag">Excel tool</span><span class="flip-hint">tap to flip ↻</span></span>
+      <span class="face back"><span class="card-title">Fresno Quantity Converter</span><span class="card-body">Built from City of Fresno standard drawings. Turns LF and SF takeoffs into cubic feet, cubic yards and tonnage.</span><span class="card-pend">Screenshot <span class="pending">PENDING</span></span></span>
+    </span></button>
+    <button class="card reveal" aria-pressed="false"><span class="card-inner">
+      <span class="face front"><span class="card-emoji">🎬</span><span class="card-title">Small Scale Civil</span><span class="card-tag">Content brand</span><span class="flip-hint">tap to flip ↻</span></span>
+      <span class="face back"><span class="card-title">Small Scale Civil</span><span class="card-body">Faceless short videos teaching construction and civil engineering.</span><span class="card-pend">Link <span class="pending">PENDING</span></span></span>
+    </span></button>
+  </div>
+</section>
+
+<!-- TIMELINE -->
+<section class="section timeline-sec" id="timeline">
+  <div class="section-head reveal"><span class="num">05</span><h2>Experience</h2></div>
+  <div class="timeline">
+    <div class="tl-line" aria-hidden="true"><span></span></div>
+    <article class="tl-item"><span class="tl-dot"></span><div class="tl-card">
+      <span class="tl-date">Jan 2026 to now</span><h3>Construction Office Assistant</h3><p class="tl-org">Avison Construction · Fresno (remote)</p><p>Plan takeoffs, quantity calculations and bid prep.</p></div></article>
+    <article class="tl-item"><span class="tl-dot"></span><div class="tl-card">
+      <span class="tl-date">Now</span><h3>Political Science</h3><p class="tl-org">Cal Poly San Luis Obispo</p><p>Political science student. Into California policy and how the state is run.</p></div></article>
+    <article class="tl-item"><span class="tl-dot"></span><div class="tl-card">
+      <span class="tl-date">May 2026 to Aug 2026</span><h3>Marina Staff</h3><p class="tl-org">Shaver Lake Marina</p></div></article>
+    <article class="tl-item"><span class="tl-dot"></span><div class="tl-card">
+      <span class="tl-date">Jan 2025 to now</span><h3>Flic Media Studio</h3><p class="tl-org">My photo and video business</p><p>Photo, video, editing and visual storytelling.</p></div></article>
+    <article class="tl-item"><span class="tl-dot"></span><div class="tl-card">
+      <span class="tl-date">Jan 2025 to Jun 2026</span><h3>Lifeguard</h3><p class="tl-org">Fresno Dolphins Swim Team</p></div></article>
+    <article class="tl-item"><span class="tl-dot"></span><div class="tl-card">
+      <span class="tl-date">Jun 2023 to Aug 2025</span><h3>Lifeguard</h3><p class="tl-org">City of Fresno</p></div></article>
+    <article class="tl-item"><span class="tl-dot"></span><div class="tl-card">
+      <span class="tl-date">High school</span><h3>Bullard High School</h3><p class="tl-org">Fresno</p><p>Two years of school leadership. Captain of varsity swim and water polo.</p></div></article>
+  </div>
+
+  <div class="awards">
+    <div class="reveal"><h3 class="sub">Certifications</h3>
+      <ul class="certs">
+        <li>American Red Cross Lifeguard</li><li>CPR/AED</li><li>First Aid</li><li>Stop the Bleed</li>
+      </ul>
+    </div>
+    <div class="reveal"><h3 class="sub">Accomplishments</h3>
+      <ul class="certs pend-list">
+        <li><span class="pending">PENDING</span> Accomplishment 1</li><li><span class="pending">PENDING</span> Accomplishment 2</li><li><span class="pending">PENDING</span> Accomplishment 3</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- FIND ME -->
+<section class="section find" id="find">
+  <div class="section-head reveal"><span class="num">06</span><h2>Find me</h2></div>
+  <p class="lede reveal">Come say hi.</p>
+  <div class="socials">
+    <a class="social live reveal" href="https://www.youtube.com/@cdubbshort" target="_blank" rel="noopener" style="--c:#ff3d6e">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="4.5" width="21" height="15" rx="4.5" fill="currentColor"/><path d="M10 8.8v6.4l5.6-3.2z" fill="#05040a"/></svg>
+      <span>YouTube</span><small>@cdubbshort</small></a>
+    <div class="social reveal" style="--c:#c084fc" aria-label="Instagram link pending">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+      <span>Instagram</span><small class="pending">PENDING</small></div>
+    <div class="social reveal" style="--c:#67e8f9" aria-label="TikTok link pending">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M14 3h3c.2 2 1.6 3.6 4 3.8v3c-1.5 0-2.9-.4-4-1.2V15a6 6 0 1 1-6-6v3.1A3 3 0 1 0 14 15z"/></svg>
+      <span>TikTok</span><small class="pending">PENDING</small></div>
+    <div class="social reveal" style="--c:#e5e7eb" aria-label="X link pending">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 4l16 16M20 4L4 20"/></svg>
+      <span>X</span><small class="pending">PENDING</small></div>
+    <div class="social reveal" style="--c:#a5f3fc" aria-label="Email pending">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="2.5" y="5" width="19" height="14" rx="3"/><path d="M3 7l9 6 9-6"/></svg>
+      <span>Email</span><small class="pending">PENDING</small></div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <p>Cole Short · San Luis Obispo and Fresno, CA</p>
+  <a href="#top" class="to-top magnetic">Back to top ↑</a>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Gallery viewer" hidden>
+  <button class="lb-close" aria-label="Close">✕</button>
+  <button class="lb-nav lb-prev" aria-label="Previous">‹</button>
+  <figure class="lb-stage"><div class="lb-media" id="lbMedia"></div><figcaption id="lbCap"></figcaption></figure>
+  <button class="lb-nav lb-next" aria-label="Next">›</button>
+  <p class="lb-hint">swipe or use arrow keys · swipe down or Esc to close</p>
+</div>
+
+<script src="main.js" defer></script>
+</body>
+</html>
